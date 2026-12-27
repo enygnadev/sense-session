@@ -131,10 +131,10 @@ async def operar(enviar: bool, indexar: list[str]) -> dict:
         ctx = nav.contexts[0]
         pg = next((p for p in ctx.pages if "search-console" in p.url),
                   ctx.pages[0] if ctx.pages else await ctx.new_page())
-        if "search-console" not in pg.url:
-            await pg.goto(PAINEL, wait_until="domcontentloaded")
+        # sempre partir do painel de sitemaps: o estado e lido dessa tela
+        await pg.goto(PAINEL, wait_until="domcontentloaded")
         await pg.bring_to_front()
-        await pg.wait_for_timeout(4000)
+        await pg.wait_for_timeout(5000)
 
         corpo = await pg.inner_text("body")
         logado = "accounts.google.com" not in pg.url and "Sign in" not in corpo[:400]
