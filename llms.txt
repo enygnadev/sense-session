@@ -1,0 +1,43 @@
+# SENSE SESSION
+
+> SENSE SESSION e o projeto de musica eletronica de Gustavo de Aguiar Martins (Santa Catarina, Brasil). Techno industrial somado ao peso do funk brasileiro: graves densos, percussao seca e repeticao hipnotica.
+
+- **Artista:** SENSE SESSION
+- **Nome real:** Gustavo de Aguiar Martins
+- **Origem:** Santa Catarina, Brasil
+- **Generos:** techno industrial, eletronica, mega funk
+- **Site oficial:** https://enygnadev.github.io/sense-session/
+
+## Concrete Series (album)
+
+16 faixas a 135 BPM, 46:55 no total. As faixas foram ordenadas por afinidade harmonica medida (analise de croma apos separacao harmonico/percussiva) e nivelamento de volume em -14 LUFS, para o album correr como uma travessia unica.
+
+Producao: as faixas foram geradas com assistencia de inteligencia artificial (Google Gemini) e depois editadas, ordenadas, mixadas e masterizadas por Gustavo de Aguiar Martins.
+
+| # | Faixa | Duracao |
+|---|---|---|
+| 01 | Carbon Hammer | 3:01 |
+| 02 | Raw Iron Weight | 2:55 |
+| 03 | Iron Tension | 2:55 |
+| 04 | Cold Concrete | 2:55 |
+| 05 | Steel Floor Pressure | 2:55 |
+| 06 | Steel Piston | 2:54 |
+| 07 | Concrete Symmetry | 2:57 |
+| 08 | Concrete Vein | 2:55 |
+| 09 | Hard Floor Press | 2:54 |
+| 10 | Chrome Piston | 2:58 |
+| 11 | Concrete Torque | 2:55 |
+| 12 | Concrete Grip | 2:55 |
+| 13 | TOMA | 2:57 |
+| 14 | Concrete Perimeter | 2:54 |
+| 15 | Relentless Piston | 2:57 |
+| 16 | Cold Pressure | 2:58 |
+
+## Paginas
+
+- [Site e player completo](https://enygnadev.github.io/sense-session/): escuta das 16 faixas na ordem do album.
+- [Identidade do autor](https://enygnadev.github.io/gustavo-martins-pnva/): Gustavo de Aguiar Martins.
+
+## Contato
+
+guga1trance@gmail.com

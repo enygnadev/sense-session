@@ -1,0 +1,98 @@
+[
+ {
+  "n": 1,
+  "t": "Carbon Hammer",
+  "f": "audio/01-carbon-hammer.mp3",
+  "d": "3:01"
+ },
+ {
+  "n": 2,
+  "t": "Raw Iron Weight",
+  "f": "audio/02-raw-iron-weight.mp3",
+  "d": "2:55"
+ },
+ {
+  "n": 3,
+  "t": "Iron Tension",
+  "f": "audio/03-iron-tension.mp3",
+  "d": "2:55"
+ },
+ {
+  "n": 4,
+  "t": "Cold Concrete",
+  "f": "audio/04-cold-concrete.mp3",
+  "d": "2:55"
+ },
+ {
+  "n": 5,
+  "t": "Steel Floor Pressure",
+  "f": "audio/05-steel-floor-pressure.mp3",
+  "d": "2:55"
+ },
+ {
+  "n": 6,
+  "t": "Steel Piston",
+  "f": "audio/06-steel-piston.mp3",
+  "d": "2:54"
+ },
+ {
+  "n": 7,
+  "t": "Concrete Symmetry",
+  "f": "audio/07-concrete-symmetry.mp3",
+  "d": "2:57"
+ },
+ {
+  "n": 8,
+  "t": "Concrete Vein",
+  "f": "audio/08-concrete-vein.mp3",
+  "d": "2:55"
+ },
+ {
+  "n": 9,
+  "t": "Hard Floor Press",
+  "f": "audio/09-hard-floor-press.mp3",
+  "d": "2:54"
+ },
+ {
+  "n": 10,
+  "t": "Chrome Piston",
+  "f": "audio/10-chrome-piston.mp3",
+  "d": "2:58"
+ },
+ {
+  "n": 11,
+  "t": "Concrete Torque",
+  "f": "audio/11-concrete-torque.mp3",
+  "d": "2:55"
+ },
+ {
+  "n": 12,
+  "t": "Concrete Grip",
+  "f": "audio/12-concrete-grip.mp3",
+  "d": "2:55"
+ },
+ {
+  "n": 13,
+  "t": "TOMA",
+  "f": "audio/13-toma.mp3",
+  "d": "2:57"
+ },
+ {
+  "n": 14,
+  "t": "Concrete Perimeter",
+  "f": "audio/14-concrete-perimeter.mp3",
+  "d": "2:54"
+ },
+ {
+  "n": 15,
+  "t": "Relentless Piston",
+  "f": "audio/15-relentless-piston.mp3",
+  "d": "2:57"
+ },
+ {
+  "n": 16,
+  "t": "Cold Pressure",
+  "f": "audio/16-cold-pressure.mp3",
+  "d": "2:58"
+ }
+]

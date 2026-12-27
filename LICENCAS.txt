@@ -1,0 +1,15 @@
+RECURSOS EXTERNOS E LICENCAS
+============================================================
+Texturas PBR .......... ambientCG.com
+  Concrete034 (concreto), Metal046B (metal escovado)
+  Licenca: CC0 1.0 Universal (dominio publico)
+  Uso comercial: permitido, sem atribuicao obrigatoria
+  https://ambientcg.com/
+
+Biblioteca 3D ......... three.js r128 - licenca MIT
+Fonte 3D .............. optimer_bold.typeface.json (three.js examples, MIT)
+Pos-processamento ..... UnrealBloomPass (three.js examples, MIT)
+Fontes de texto ....... Cinzel e Rajdhani - SIL Open Font License 1.1
+                        via Google Fonts
+
+Audio, capa e foto .... Gustavo de Aguiar Martins (SENSE SESSION)
