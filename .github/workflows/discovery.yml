@@ -1,0 +1,93 @@
+name: discovery
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # toda segunda as 03:17 UTC — reavisa os buscadores sem depender de push
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validar XML e JSON
+        run: |
+          python3 - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          ET.parse("sitemap.xml")
+          ET.parse("feed.xml")
+          for f in ("tracks.json", "ai-answer.json", "entity.json"):
+              json.load(open(f, encoding="utf-8"))
+          print("xml e json ok")
+          PY
+
+      - name: Validar JSON-LD do index.html
+        run: |
+          python3 - <<'PY'
+          import json, re
+          s = open("index.html", encoding="utf-8").read()
+          blocos = re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)
+          assert blocos, "index.html sem JSON-LD"
+          for b in blocos:
+              g = json.loads(b)
+          tipos = {n["@type"] for n in g["@graph"]}
+          faltando = {"Person", "MusicGroup", "MusicAlbum"} - tipos
+          assert not faltando, f"JSON-LD sem: {faltando}"
+          album = next(n for n in g["@graph"] if n["@type"] == "MusicAlbum")
+          faixas = json.load(open("tracks.json", encoding="utf-8"))
+          assert len(album["track"]) == len(faixas), "JSON-LD e tracks.json divergem"
+          print(f"JSON-LD ok: {len(album['track'])} faixas")
+          PY
+
+      - name: Validar lista de faixas estatica no HTML
+        run: |
+          python3 - <<'PY'
+          import json, re
+          s = open("index.html", encoding="utf-8").read()
+          faixas = json.load(open("tracks.json", encoding="utf-8"))
+          # a lista precisa existir no HTML: rastreador de IA nao executa JavaScript
+          n = len(re.findall(r'class="fx" data-i=', s))
+          assert n == len(faixas), f"HTML tem {n} faixas estaticas, tracks.json tem {len(faixas)}"
+          for f in faixas:
+              assert f["t"] in s, f'faixa ausente no HTML: {f["t"]}'
+          print(f"lista estatica ok: {n} faixas")
+          PY
+
+      - name: Validar robots.txt
+        run: |
+          python3 - <<'PY'
+          obrigatorios = ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot",
+                          "Google-Extended", "Applebot", "CCBot", "Sitemap:"]
+          r = open("robots.txt", encoding="utf-8").read()
+          faltando = [a for a in obrigatorios if a not in r]
+          assert not faltando, f"robots.txt sem: {faltando}"
+          print("robots.txt ok")
+          PY
+
+      - name: Conferir arquivos de audio
+        run: |
+          python3 - <<'PY'
+          import json, os
+          faixas = json.load(open("tracks.json", encoding="utf-8"))
+          faltando = [f["f"] for f in faixas if not os.path.exists(f["f"])]
+          assert not faltando, f"audio ausente: {faltando}"
+          print(f"{len(faixas)} arquivos de audio presentes")
+          PY
+
+  avisar-buscadores:
+    needs: validar
+    runs-on: ubuntu-latest
+    if: github.event_name != 'pull_request'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar o GitHub Pages publicar
+        run: sleep 90
+      - name: IndexNow
+        run: python3 tools/indexnow.py --submit

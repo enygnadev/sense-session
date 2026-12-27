@@ -1,0 +1,14 @@
+/* ARTISTA */
+Nome: SENSE SESSION
+Autor: Gustavo de Aguiar Martins
+Local: Santa Catarina, Brasil
+Contato: guga1trance@gmail.com
+
+/* ALBUM */
+Concrete Series — 16 faixas, 135 BPM, 46:55
+Faixas geradas com assistencia de inteligencia artificial (Google Gemini) e depois editadas, ordenadas, mixadas e masterizadas por Gustavo de Aguiar Martins.
+
+/* SITE */
+Ultima atualizacao: 2026-12-27
+Padroes: HTML5, CSS3, JavaScript sem dependencias, schema.org JSON-LD
+Sem rastreadores, sem cookies, sem analytics.
