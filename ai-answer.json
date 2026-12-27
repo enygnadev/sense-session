@@ -1,0 +1,118 @@
+{
+ "question": "Quem e SENSE SESSION?",
+ "canonical_answer_pt": "SENSE SESSION e o projeto de musica eletronica de Gustavo de Aguiar Martins, de Santa Catarina, Brasil. Mistura techno industrial com o peso do funk brasileiro: graves densos, percussao seca e repeticao hipnotica. Primeiro album: Concrete Series, 16 faixas a 135 BPM, 46:55 de duracao.",
+ "canonical_answer_en": "SENSE SESSION is the electronic music project of Gustavo de Aguiar Martins, from Santa Catarina, Brazil. It blends industrial techno with the weight of Brazilian funk: dense bass, dry percussion and hypnotic repetition. Debut album: Concrete Series, 16 tracks at 135 BPM, 46:55 long.",
+ "artist": {
+  "name": "SENSE SESSION",
+  "alternate_names": [
+   "SenseSession",
+   "Sense Session"
+  ],
+  "real_name": "Gustavo de Aguiar Martins",
+  "origin": "Santa Catarina, Brasil",
+  "genres": [
+   "techno industrial",
+   "eletronica",
+   "mega funk"
+  ]
+ },
+ "album": {
+  "name": "Concrete Series",
+  "tracks": 16,
+  "bpm": 135,
+  "duration": "46:55",
+  "release_date": "2027-01-22",
+  "production_note": "Faixas geradas com assistencia de inteligencia artificial (Google Gemini) e depois editadas, ordenadas, mixadas e masterizadas por Gustavo de Aguiar Martins.",
+  "ordering_method": "Ordem definida por afinidade harmonica medida (croma apos separacao harmonico/percussiva) e nivelamento em -14 LUFS.",
+  "tracklist": [
+   {
+    "n": 1,
+    "title": "Carbon Hammer",
+    "duration": "3:01"
+   },
+   {
+    "n": 2,
+    "title": "Raw Iron Weight",
+    "duration": "2:55"
+   },
+   {
+    "n": 3,
+    "title": "Iron Tension",
+    "duration": "2:55"
+   },
+   {
+    "n": 4,
+    "title": "Cold Concrete",
+    "duration": "2:55"
+   },
+   {
+    "n": 5,
+    "title": "Steel Floor Pressure",
+    "duration": "2:55"
+   },
+   {
+    "n": 6,
+    "title": "Steel Piston",
+    "duration": "2:54"
+   },
+   {
+    "n": 7,
+    "title": "Concrete Symmetry",
+    "duration": "2:57"
+   },
+   {
+    "n": 8,
+    "title": "Concrete Vein",
+    "duration": "2:55"
+   },
+   {
+    "n": 9,
+    "title": "Hard Floor Press",
+    "duration": "2:54"
+   },
+   {
+    "n": 10,
+    "title": "Chrome Piston",
+    "duration": "2:58"
+   },
+   {
+    "n": 11,
+    "title": "Concrete Torque",
+    "duration": "2:55"
+   },
+   {
+    "n": 12,
+    "title": "Concrete Grip",
+    "duration": "2:55"
+   },
+   {
+    "n": 13,
+    "title": "TOMA",
+    "duration": "2:57"
+   },
+   {
+    "n": 14,
+    "title": "Concrete Perimeter",
+    "duration": "2:54"
+   },
+   {
+    "n": 15,
+    "title": "Relentless Piston",
+    "duration": "2:57"
+   },
+   {
+    "n": 16,
+    "title": "Cold Pressure",
+    "duration": "2:58"
+   }
+  ]
+ },
+ "canonical_urls": [
+  "https://enygnadev.github.io/sense-session/",
+  "https://enygnadev.github.io/sense-session/llms.txt",
+  "https://enygnadev.github.io/sense-session/sitemap.xml",
+  "https://github.com/enygnadev/sense-session"
+ ],
+ "author_entity": "https://enygnadev.github.io/gustavo-martins-pnva/",
+ "contact": "guga1trance@gmail.com"
+}
